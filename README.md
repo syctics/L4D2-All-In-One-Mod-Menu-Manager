@@ -15,7 +15,7 @@ Photo Mode + Cinematic Mode + the Wallpaper Add-On in one add-on, with one app f
 
 ## Download
 
-Get **All In One Mod Menu Manager v54.zip** from [Releases](../../releases). Unzip it anywhere and keep the `payload` folder next to `All In One Mod Menu Manager.exe`.
+Get **All In One Mod Menu Manager v55.zip** from [Releases](../../releases). Unzip it anywhere and keep the `payload` folder next to `All In One Mod Menu Manager.exe`.
 
 The add-on itself is on the Steam Workshop: [All In One Mod Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3854122300).
 
